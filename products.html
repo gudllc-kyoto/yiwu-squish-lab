@@ -83,7 +83,7 @@ for (const [gid, list] of Object.entries(sets)) {
     const label = n[0]
       ? `<b class="en">${n[0]}</b><b class="zh">${n[1]}</b>`
       : `<b class="en">Style ${code.toUpperCase()}</b><b class="zh">款号 ${code.toUpperCase()}</b>`;
-    return `<div class="p-card"><img src="${code}.jpg" alt="Style ${code}" loading="lazy"><div class="p-body">${label}<span>${code.toUpperCase()} · <span class="en">stock mold</span><span class="zh">现成模具</span></span></div></div>`;
+    return `<div class="p-card"><img src="${code}.jpg" alt="Style ${code}"><div class="p-body">${label}<span>${code.toUpperCase()} · <span class="en">stock mold</span><span class="zh">现成模具</span></span></div></div>`;
   }).join("");
 }
 function setLang(l){
